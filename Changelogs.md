@@ -1,24 +1,35 @@
 NEW Items:
+
 Name: **Axe of Rage**
 Concept: Pretty damn powerful. Stone axe with 29 attack damage. Gives you Strength when held in hand. Periodically it gives you absorption.
+
 Name: **Enchanted Apple**
 Concept: just a enchanted golden apple nothin special
+
 Name: **Seamsplitter**
 Concept: Great bow with amazing enchants. No special effects.
+
 Name: **Lucky Rod**
 Concept: A simple fishing rod that is lucky when fishing.
+
 Name: **Creeper Head Mk.II**
 Concept: Has a chance to have blast protection 1-10.
+
 Name: **Pillow Padded Boots**
 Concept: Survive more larger falls then the current leading competitor.
+
 Name: **Pro's Chestplate**
 Concept: pretty amazing chestplate
+
 Name: **Not Pro's Chestplate**
 Concept: rom's Chestplate lol
+
 Name: **Starvation Curse**
 Concept: Gives the enemy player starvation at a level that directly combats the hunger charm
+
 Name: **Chain of Protection**
 Concept: You gain big boy slowness barely letting you move, and gives you good resistance.
+
 Name: **Cream of Hell**
 Concept: You are invincible to fire and if you hit someone with it they burn up in flames as well.
 
